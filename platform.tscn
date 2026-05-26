@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cugbu4w0rbbx5"]
+
+[ext_resource type="Texture2D" uid="uid://rjjqgrbqi68f" path="res://Sprites/Tiles/Default/terrain_sand_cloud.png" id="1_mi635"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
+size = Vector2(60, 43)
+
+[node name="platform" type="AnimatableBody2D" unique_id=1986765094]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=946794025]
+texture = ExtResource("1_mi635")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1754452834]
+position = Vector2(1, -6.5)
+shape = SubResource("RectangleShape2D_s8bxr")
